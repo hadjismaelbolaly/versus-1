@@ -1,0 +1,126 @@
+
+
+/* Footer.css */
+
+.footer {
+  --bg-panel: #14172f;
+  --gold: #c9a24e;
+  --parchment: #f3ebda;
+  --muted: #a9a6c4;
+  --line: rgba(201, 162, 78, 0.22);
+
+  background: var(--bg-panel);
+  border-top: 1px solid var(--line);
+  padding: 3.5rem 1.5rem 1.5rem;
+  font-family: "Work Sans", sans-serif;
+}
+
+.footer * {
+  box-sizing: border-box;
+}
+
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2.5rem;
+}
+
+@media (max-width: 700px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--parchment);
+}
+
+.footer-brand svg {
+  color: var(--gold);
+}
+
+.footer-brand span {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.2rem;
+}
+
+.footer-brand p {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0.3rem 0 0;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.footer-links,
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  font-family: "Space Mono", monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+
+.footer-links button {
+  background: none;
+  border: none;
+  color: var(--muted);
+  text-align: left;
+  font-size: 0.85rem;
+  padding: 0.15rem 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.footer-links button:hover {
+  color: var(--gold);
+}
+
+.social-row {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.social-row a {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+}
+
+.social-row a:hover {
+  background: var(--gold);
+  color: #191100;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 3rem;
+  opacity: 0.7;
+}

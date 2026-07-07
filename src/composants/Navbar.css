@@ -1,0 +1,137 @@
+
+
+/* Navbar.css
+   Uses CSS variables with fallbacks so it works standalone,
+   but will pick up the shared palette once variables.css is added.
+   --bg-deep, --bg-panel-2, --gold, --parchment, --muted, --line
+*/
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg-deep, #0e1024ee);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line, rgba(201, 162, 78, 0.22));
+  font-family: "Work Sans", sans-serif;
+}
+
+.navbar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.5rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  color: var(--parchment, #f3ebda);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.navbar-brand svg {
+  color: var(--gold, #c9a24e);
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.4rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar-link {
+  background: none;
+  border: none;
+  color: var(--muted, #a9a6c4);
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+  color: var(--gold, #c9a24e);
+  border-color: var(--gold, #c9a24e);
+}
+
+.navbar-cta {
+  display: block;
+}
+
+.navbar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--gold, #c9a24e);
+  border: 1px solid var(--gold, #c9a24e);
+  border-radius: 2px;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.navbar-btn:hover {
+  transform: translateY(-1px);
+}
+
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--parchment, #f3ebda);
+  cursor: pointer;
+}
+
+.navbar-mobile {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .navbar-links,
+  .navbar-cta {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-mobile {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 1.5rem 1.2rem;
+    border-top: 1px solid var(--line, rgba(201, 162, 78, 0.22));
+  }
+
+  .navbar-mobile-link {
+    background: none;
+    border: none;
+    text-align: left;
+    color: var(--parchment, #f3ebda);
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line, rgba(201, 162, 78, 0.22));
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  .navbar-mobile-link.accent {
+    color: var(--gold, #c9a24e);
+  }
+}

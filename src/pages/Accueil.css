@@ -1,0 +1,353 @@
+/* Accueil.css
+   Toutes les règles sont scopées sous .accueil pour éviter tout conflit
+   avec les classes du même nom dans les autres pages. */
+
+.accueil {
+  --bg-deep: #0e1024;
+  --bg-panel: #14172f;
+  --bg-panel-2: #191c3b;
+  --gold: #c9a24e;
+  --ochre: #b5652f;
+  --parchment: #f3ebda;
+  --muted: #a9a6c4;
+  --line: rgba(201, 162, 78, 0.22);
+
+  font-family: "Work Sans", sans-serif;
+  color: var(--parchment);
+}
+
+.accueil * {
+  box-sizing: border-box;
+}
+
+.accueil h1,
+.accueil h2,
+.accueil h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.accueil p {
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
+.accueil a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.accueil .eyebrow {
+  font-family: "Space Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+
+/* BUTTONS */
+.accueil .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 2px;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  font-family: inherit;
+}
+
+.accueil .btn:hover {
+  transform: translateY(-1px);
+}
+
+.accueil .btn-gold {
+  background: var(--gold);
+  color: #191100;
+  border-color: var(--gold);
+}
+
+.accueil .btn-ghost-gold {
+  background: transparent;
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.accueil .btn-ghost {
+  background: transparent;
+  color: var(--parchment);
+  border-color: var(--line);
+}
+
+/* HERO */
+.accueil .hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 6rem;
+  overflow: hidden;
+  background: var(--bg-deep);
+}
+
+.accueil .hero-sigil {
+  position: absolute;
+  right: -80px;
+  top: -60px;
+  opacity: 0.55;
+  pointer-events: none;
+  animation: accueil-spin 90s linear infinite;
+}
+
+@keyframes accueil-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.accueil .hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.accueil .hero h1 {
+  font-size: 3.4rem;
+  line-height: 1.05;
+  margin-bottom: 1.1rem;
+  color: var(--parchment) !important;
+}
+
+.accueil .hero h1 em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.accueil .hero-tagline {
+  font-size: 1.05rem;
+  max-width: 480px;
+  margin-bottom: 2rem;
+}
+
+.accueil .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* Colonne qui contient la photo — centrée, ni étirée ni contrainte
+   à une hauteur artificielle. */
+.accueil .hero-portrait {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+/* Cadre de la photo — nom unique (hero-photo-frame, pas portrait-frame)
+   pour ne jamais entrer en conflit avec un cadre similaire sur une autre
+   page (ex: About.css). La largeur est plafonnée, la hauteur suit
+   naturellement les proportions réelles de la photo (pas de recadrage,
+   pas d'étirement, pas d'espace vide). */
+.accueil .hero-photo-frame {
+  width: 100%;
+  height: clamp(220px, 32vw, 420px);
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  color: var(--gold);
+  background: linear-gradient(160deg, var(--bg-panel), var(--bg-panel-2));
+  font-family: "Space Mono", monospace;
+  font-size: 0.72rem;
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+}
+
+.accueil .hero-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border-radius: 4px;
+}
+
+@media (max-width: 900px) {
+  .accueil .hero {
+    grid-template-columns: 1fr;
+    padding-top: 3rem;
+  }
+  .accueil .hero h1 {
+    font-size: 2.4rem;
+  }
+  .accueil .hero-portrait {
+    order: -1;
+  }
+  .accueil .hero-photo-frame {
+    height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .accueil .hero-photo-frame {
+    height: 240px;
+  }
+}
+
+/* INTRO STRIP */
+.accueil .intro-strip {
+  background: var(--bg-panel);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 3rem 1.5rem;
+}
+
+.accueil .intro-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.accueil .intro-inner p {
+  color: var(--parchment);
+  font-size: 1.02rem;
+  opacity: 0.85;
+}
+
+/* SECTIONS */
+.accueil .section {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+  background: var(--bg-deep);
+}
+
+.accueil .section.alt {
+  background: var(--bg-panel);
+  max-width: none;
+}
+
+.accueil .section.alt > * {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.accueil .section-title {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 3rem;
+}
+
+.accueil .section-title.light h2 {
+  color: var(--parchment);
+}
+
+.accueil .section-sub {
+  color: var(--muted);
+}
+
+.accueil .grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+@media (max-width: 900px) {
+  .accueil .grid-3 { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .accueil .grid-3 { grid-template-columns: 1fr; }
+}
+
+.accueil .card {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1.8rem;
+  text-align: left;
+  color: var(--parchment);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.accueil .card svg {
+  color: var(--gold);
+}
+
+.accueil .card h3 {
+  font-size: 1.15rem;
+  margin-top: 0.3rem;
+}
+
+.accueil .card p {
+  font-size: 0.88rem;
+}
+
+.accueil .center-cta {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+/* TESTIMONIALS (aperçu sur l'accueil) */
+.accueil .testimonial-card {
+  position: relative;
+  background: var(--bg-panel-2);
+}
+
+.accueil .quote-icon {
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+.accueil .testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.accueil .testimonial-name {
+  font-family: "Space Mono", monospace;
+  font-size: 0.78rem;
+  color: var(--parchment);
+}
+
+.accueil .stars {
+  display: flex;
+  gap: 2px;
+}
+
+/* CTA BAND */
+.accueil .cta-band {
+  position: relative;
+  text-align: center;
+  padding: 5rem 1.5rem;
+  background: linear-gradient(160deg, var(--bg-panel-2), var(--bg-deep));
+  border-top: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.accueil .cta-band h2 {
+  font-size: 2rem;
+}
+
+.accueil .cta-band p {
+  margin-bottom: 1.6rem;
+}

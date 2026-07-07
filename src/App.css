@@ -1,0 +1,182 @@
+/* App.css
+   Styles globaux du conteneur principal, des boutons flottants
+   et des sections temporaires (rendez-vous / footer). */
+
+/* Fond global appliqué à toute la page (évite tout espace blanc
+   entre le contenu et le bord de l'écran, quelle que soit la largeur
+   du composant affiché). */
+html, body, #root {
+  background: #0e1024;
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+.app {
+  --bg-deep: #0e1024;
+  --bg-panel: #14172f;
+  --gold: #c9a24e;
+  --parchment: #f3ebda;
+  --muted: #a9a6c4;
+  --line: rgba(201, 162, 78, 0.22);
+
+  background: var(--bg-deep);
+  color: var(--parchment);
+  font-family: "Work Sans", sans-serif;
+  height: 100%;
+  max-height: 100vh;
+  overflow-y: auto;
+  position: relative;
+  scroll-behavior: smooth;
+}
+
+.app * {
+  box-sizing: border-box;
+}
+
+/* FLOATING BUTTONS */
+.float-btn {
+  position: fixed;
+  right: 1.4rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  z-index: 60;
+  border: none;
+  cursor: pointer;
+}
+
+.float-btn.whatsapp {
+  bottom: 1.4rem;
+  background: #25d366;
+  color: #08260f;
+}
+
+.float-btn.call {
+  bottom: 5.2rem;
+  background: var(--gold);
+  color: #191100;
+}
+
+.float-btn.top {
+  bottom: 9rem;
+  background: #191c3b;
+  color: var(--gold);
+  border: 1px solid var(--line);
+}
+
+/* TEMPORARY: Rendez-vous placeholder */
+.page-placeholder {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 6rem;
+  text-align: center;
+}
+
+.page-placeholder .eyebrow {
+  font-family: "Space Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+
+.page-placeholder h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.2rem;
+  margin: 0 0 1rem;
+}
+
+.page-placeholder p {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.page-placeholder code {
+  color: var(--gold);
+  font-family: "Space Mono", monospace;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 2px;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #191100;
+  border-color: var(--gold);
+}
+
+/* TEMPORARY: Footer placeholder */
+.footer-placeholder {
+  background: var(--bg-panel);
+  border-top: 1px solid var(--line);
+  padding: 2.5rem 1.5rem 1.5rem;
+}
+
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.1rem;
+}
+
+.footer-brand svg {
+  color: var(--gold);
+}
+
+.social-row {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.social-row a {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 1.8rem;
+  opacity: 0.7;
+}
+
+.footer-note {
+  opacity: 0.6;
+  font-style: italic;
+}
