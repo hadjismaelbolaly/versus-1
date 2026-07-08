@@ -11,7 +11,7 @@ import Services from "./pages/Services";
 import Products from "./pages/Products";
 import Testimonials from "./pages/Testimonials";
 import Blog from "./pages/Blog";
-import Faq from "./pages/Faq";
+import Faq from "./pages/FAQ";
 import Contact from "./pages/Contact";
 import RendezVous from "./pages/RendezVous";
 
