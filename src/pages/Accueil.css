@@ -200,7 +200,7 @@
   .accueil .hero-photo-frame {
     height: 320px;
   }
-}
+
 
 @media (max-width: 480px) {
   .accueil .hero-photo-frame {
