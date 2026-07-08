@@ -181,16 +181,16 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: top !important;
   display: block;
   border-radius: 4px;
 }
 
-@media (max-width: 900px) {
-  .accueil .hero {
-    grid-template-columns: 1fr;
-    padding-top: 3rem;
+@media (max-width: 480px) {
+  .accueil .hero-photo-frame img {
+    object-fit: contain !important;
   }
+}
   .accueil .hero h1 {
     font-size: 2.4rem;
   }
