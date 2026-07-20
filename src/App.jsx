@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { MessageCircle, Phone, ArrowUp } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 import Navbar from "./composants/Navbar";
 import Footer from "./composants/Footer";
@@ -81,6 +82,7 @@ export default function App() {
           <ArrowUp size={20} strokeWidth={1.8} />
         </button>
       )}
+      <Analytics />
     </div>
   );
 }
