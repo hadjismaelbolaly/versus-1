@@ -1,0 +1,165 @@
+/* About.css
+   Toutes les règles sont scopées sous .about (le conteneur racine du composant)
+   pour éviter tout conflit avec les classes du même nom dans les autres pages. */
+
+.about {
+  --bg-deep: #0e1024;
+  --bg-panel: #14172f;
+  --bg-panel-2: #191c3b;
+  --gold: #c9a24e;
+  --parchment: #f3ebda;
+  --muted: #a9a6c4;
+  --line: rgba(201, 162, 78, 0.22);
+
+  font-family: "Work Sans", sans-serif;
+  color: var(--parchment);
+  background: var(--bg-deep);
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+}
+
+.about * {
+  box-sizing: border-box;
+}
+
+.about h1,
+.about h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.about p {
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
+.about .eyebrow {
+  font-family: "Space Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+
+.about .page-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 3rem;
+}
+
+.about .page-header h1 {
+  font-size: 2.4rem;
+  color: #f3ebda
+}
+
+/* GRID */
+.about .about-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .about .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Cadre photo — nom unique pour ne jamais entrer en conflit avec
+   un cadre similaire sur une autre page (ex: Accueil.css) */
+.about .about-portrait-frame {
+ 
+  width: 100%;
+  max-width: 100%;
+  height: 420px;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  color: var(--gold);
+  background: linear-gradient(160deg, var(--bg-panel), var(--bg-panel-2));
+  font-family: "Space Mono", monospace;
+  font-size: 0.72rem;
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+}
+
+
+.about .about-portrait-frame span {
+  color: var(--muted);
+}
+
+.about .about-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border-radius: 4px;
+}
+
+/* TEXT */
+.about .about-text h3 {
+  margin-top: 1.6rem;
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+
+.about .value-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.about .value-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--parchment);
+  font-size: 0.92rem;
+}
+
+.about .value-list svg {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+/* CTA BUTTON */
+.about .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 2px;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  font-family: inherit;
+  margin-top: 1rem;
+}
+
+.about .btn:hover {
+  transform: translateY(-1px);
+}
+
+.about .btn-gold {
+  background: var(--gold);
+  color: #191100;
+  border-color: var(--gold);
+}

@@ -1,0 +1,115 @@
+
+
+/* Testimonials.css
+   Palette locale (à terme, sortir ces variables dans un variables.css partagé) */
+
+.testimonials {
+  --bg-deep: #0e1024;
+  --bg-panel-2: #191c3b;
+  --gold: #c9a24e;
+  --parchment: #f3ebda;
+  --muted: #a9a6c4;
+  --line: rgba(201, 162, 78, 0.22);
+
+  font-family: "Work Sans", sans-serif;
+  color: var(--parchment);
+  background: var(--bg-deep);
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+}
+
+.testimonials * {
+  box-sizing: border-box;
+}
+
+.testimonials h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  font-size: 2.4rem;
+}
+
+.testimonials p {
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
+.eyebrow {
+  font-family: "Space Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+
+.page-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 3rem;
+}
+
+/* GRID */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
+
+.card {
+  position: relative;
+  background: var(--bg-panel-2);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--parchment);
+  opacity: 0.9;
+}
+
+.quote-icon {
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.testimonial-name {
+  font-family: "Space Mono", monospace;
+  font-size: 0.78rem;
+  color: var(--parchment);
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.note-text {
+  text-align: center;
+  max-width: 620px;
+  margin: 2.5rem auto 0;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
