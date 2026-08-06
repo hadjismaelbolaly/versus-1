@@ -98,7 +98,7 @@ export default function Footer({ onNavigate }) {
         {" "}
        <span
           onClick={() => onNavigate && onNavigate("admin")}
-          style={{ cursor: "default", opacity: 0.15, fontSize: "10px" }}>
+          style={{ cursor: "pointer", opacity: 1, fontSize: "16px", color: "#f5d78e" }}>
     •
         </span>
       </div>
