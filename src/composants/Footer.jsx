@@ -93,8 +93,14 @@ export default function Footer({ onNavigate }) {
         </div>
       </div>
 
-      <div className="footer-bottom">
-        © {new Date().getFullYear()} Hadj Ismaël Bohlaly — Tous droits réservés.
+     <div className="footer-bottom">
+  ©        {new Date().getFullYear()} Hadj Ismaël Bohlaly — Tous droits réservés.
+        {" "}
+       <span
+          onClick={() => onNavigate && onNavigate("admin")}
+          style={{ cursor: "default", opacity: 0.15, fontSize: "10px" }}>
+    •
+        </span>
       </div>
     </footer>
   );

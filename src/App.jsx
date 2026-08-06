@@ -17,6 +17,7 @@ import Contact from "./pages/Contact";
 import RendezVous from "./pages/RendezVous";
 
 import "./App.css";
+import Admin from "./pages/Admin";
 
 /**
  * App
@@ -56,6 +57,8 @@ export default function App() {
         {page === "faq" && <Faq />}
         {page === "contact" && <Contact />}
         {page === "rendezvous" && <RendezVous />}
+        {page === "blog" && <Blog />}
+        {page === "admin" && <Admin />}
       </main>
 
       <Footer onNavigate={goTo} />
