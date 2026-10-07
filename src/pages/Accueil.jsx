@@ -10,9 +10,9 @@ import herophoto from "../assets/boh.jpeg";
 
 
 /* Coordonnées officielles */
-export const WHATSAPP_LINK = "https://wa.me/message/5XUQKSLTFK6RO1";
-export const PHONE_NUMBER = "+22666725852";
-export const PHONE_DISPLAY = "+226 66 72 58 52";
+export const WHATSAPP_LINK = "https://wa.me/message/7ZPNT4WUNBYGI1";
+export const PHONE_NUMBER = "+22604469454";
+export const PHONE_DISPLAY = "+226 04 46 94 54";
 export const EMAIL = "hadjismaelbolaly@gmail.com";
 export const YOUTUBE_LINK =
   "https://youtube.com/@hadjismaelbolalyofficiel?si=nrCuXn7kza5Jyn_v";
